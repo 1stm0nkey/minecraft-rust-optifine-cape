@@ -8,5 +8,5 @@ description = "Loads OptiFine capes for players."
 
 [native]
 game = "26.3"
-horizon = "nightly-2026-12-06"
-mixins = ""
+horizon = "11cd443"
+mixins = "5a64af93"
