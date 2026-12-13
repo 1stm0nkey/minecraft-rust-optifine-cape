@@ -3,4 +3,5 @@ name = "OptiFine Capes"
 version = "0.1.0"
 api = "0.2"
 side = "client"
+capabilities = ["client"]
 description = "Loads OptiFine capes for players."
