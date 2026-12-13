@@ -8,5 +8,5 @@ description = "Loads OptiFine capes for players."
 
 [native]
 game = "26.3"
-horizon = "26.3"
+horizon = "11cd443"
 mixins = ""
