@@ -1,6 +1,7 @@
 id = "optifine_capes"
 name = "OptiFine Capes"
 version = "0.1.0"
+game = "26.3"
 api = "0.2"
 side = "client"
 description = "Loads OptiFine capes for players."
