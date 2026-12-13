@@ -1,0 +1,7 @@
+id = "optifine_capes"
+name = "OptiFine Capes"
+version = "0.1.0"
+api = "0.2"
+kind = "native"
+side = "client"
+description = "Loads OptiFine capes for players."
