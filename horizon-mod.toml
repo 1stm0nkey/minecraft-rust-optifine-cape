@@ -5,3 +5,5 @@ api = "0.2"
 side = "client"
 capabilities = ["registries"]
 description = "Loads OptiFine capes for players."
+
+[native]
