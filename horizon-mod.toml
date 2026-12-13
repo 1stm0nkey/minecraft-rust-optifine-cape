@@ -2,11 +2,10 @@ id = "optifine_capes"
 name = "OptiFine Capes"
 version = "0.1.0"
 api = "0.2"
-side = "client"
 capabilities = ["registries"]
 description = "Loads OptiFine capes for players."
 
 [native]
 game = "26.3"
-horizon = "11cd443"
-mixins = "5a64af93"
+horizon = "ba6344a59cb9e755b730dcf02285fc0d33b97d3c"
+mixins = "e59da90"
